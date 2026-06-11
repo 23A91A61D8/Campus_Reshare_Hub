@@ -3,14 +3,6 @@
 
 ### AI-Assisted Campus Lost & Found and Smart Student Marketplace Platform
 
-[![Firebase](https://img.shields.io/badge/Backend-Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)](https://firebase.google.com/)
-[![HTML5](https://img.shields.io/badge/Frontend-HTML5%20%7C%20CSS3%20%7C%20JS-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![EmailJS](https://img.shields.io/badge/Notifications-EmailJS-0078D4?style=for-the-badge)](https://www.emailjs.com/)
-[![AI Powered](https://img.shields.io/badge/AI-Smart%20Matching%20%7C%20Chatbot-8A2BE2?style=for-the-badge)](https://github.com/Akshatkeshri033/Cammpus-ReShare-Hub)
-[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
-
----
-
 ## 📌 Table of Contents
 
 - [Overview](#-overview)
